@@ -1,0 +1,157 @@
+/* import roboto */
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* variable */
+:root {
+  /* colors */
+  --dark-clr: #1f2937;
+  --white-clr-1: #f9faf8;
+}
+
+body {
+  li {
+    list-style: none;
+  }
+  a {
+    text-decoration: none;
+  }
+  /* header */
+  #id-header {
+    background-color: var(--dark-clr);
+    height: 64px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5rem;
+
+    /* logo */
+    #id-logo {
+      a {
+        font:
+          900 24px "Roboto",
+          sans-serif;
+        color: var(--white-clr-1);
+      }
+    }
+
+    /* navigation bar */
+    .cls-nav-bar {
+      /* ul */
+      #id-ul {
+        display: flex;
+        gap: 1rem;
+
+        /* li */
+        .cls-item {
+          /* link */
+          .cls-link {
+            font-size: 16px;
+            font:
+              400 18px "Roboto",
+              sans-serif;
+            color: #e3e3e3;
+            text-transform: capitalize;
+
+            /* hover */
+            &:hover {
+              color: var(--white-clr-1);
+              font-weight: 600;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  /* main */
+  #id-main {
+    color: white;
+    .cls-sect {
+      margin-bottom: 1rem;
+    }
+
+    /* home */
+    #id-home {
+      padding: 0 5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-evenly;
+      align-items: center;
+      gap: 1rem;
+
+      background-color: var(--dark-clr);
+      min-height: calc(100vh - 64px);
+
+      #id-home-txt,
+      #id-home-img {
+        flex: 1 1 250px;
+        height: 275px;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      /* home text */
+      #id-home-txt {
+        border: 1px solid red;
+
+        h1 {
+          font:
+            900 48px/1.5 "Roboto",
+            sans-serif;
+        }
+        p,
+        #id-sign-up {
+          font:
+            400 18px/1.5 "Roboto",
+            sans-serif;
+        }
+
+        p {
+          color: #e5e7eb;
+        }
+
+        #id-sign-up {
+          padding: 4px;
+          width: 120px;
+          text-align: center;
+          background-color: #3882f6;
+          color: var(--white-clr-1);
+          border-radius: 5px;
+        }
+      }
+
+      /* home image */
+      #id-home-img > img {
+        width: 100%;
+        height: inherit;
+        object-fit: cover;
+        border-radius: 5px;
+      }
+    }
+
+    /* services */
+    #id-service {
+      background-color: blanchedalmond;
+    }
+
+    /* about */
+    #id-about {
+      background-color: aquamarine;
+    }
+
+    /* contact us */
+    #id-contact {
+      background-color: beige;
+    }
+  }
+}
